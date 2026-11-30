@@ -1,0 +1,10 @@
+{
+  "name": "selenium-project",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  }
+}
+
+
